@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<tr>
+    <th>Name</th>
+    <th>Model</th>
+    <th>Brand</th>
+    <th>Image</th>
+</tr>
+<tr th:each = "d : ${devices.content}"></tr>
+<td th:text =  "${d.deviceName}"></td>
+<td th:text = "${d.Model}"></td>
+<td th:text = "${d.Brand}"></td>
+</body>
+</html>
